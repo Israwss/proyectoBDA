@@ -1,0 +1,2 @@
+Nota de prueba
+Pizzería — almacenamiento BLOB + ruta.
